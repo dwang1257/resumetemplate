@@ -1,0 +1,178 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\usepackage[top=0.75cm, bottom=1cm, left=1cm, right=1cm]{geometry}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{0pt}}
+  }
+}
+
+% UPDATED COMMAND: 
+% All info on one line: Company | Position on left, Date | Location on right
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\footnotesize \textbf{#2} $|$ \textbf{#4}} \\
+      \textit{\small #3} & \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{0pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Large \scshape Dylan Wang} \\[3mm]
+    \small
+    (978) 494-3369 $|$
+    \href{mailto:dwang2022@gmail.com}{dwang2022@gmail.com} $|$
+    \href{https://www.linkedin.com/in/dylanwang1/}{linkedin.com/in/dylanwang1} $|$
+    \href{https://github.com/dwang1257}{github.com/dwang1257} $|$
+    \href{https://dwang.pro}{dwang.pro}
+    \vspace{-8pt}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Massachusetts Amherst}{Expected: May 2026}
+      {Bachelor of Science in Computer Engineering - Minor in Engineering Management}{Amherst, MA}
+  \resumeSubHeadingListEnd
+  \vspace{-10pt}
+  \resumeItemListStart
+    \resumeItem{Relevant Coursework: Data Structures \& Algorithms, Object Oriented Programming, Computer Networking, Probability \& Statistics, Discrete Math, Linear Algebra, Artificial Intelligence, Hardware Machine Learning, Operating Systems}
+    \vspace{-5pt}
+    \resumeItem{Leadership: Vice President of Lettuce Club, Resident Assistant}
+  \resumeItemListEnd
+  \vspace{-10pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Cloud \& Infrastructure}{: AWS, Kubernetes, Docker, Jenkins, Maven, Git, Jira, Insomnia, Splunk, Snowflake, Linux} \\[1mm]
+     \textbf{Languages}{: Python, Java, TypeScript, JavaScript, C, C++, SQL, HTML5, CSS} \\[1mm]
+     \textbf{Frameworks \& Databases}{: Spring Boot, Angular, React, Next.js, Flask, Node.js, PostgreSQL, Redis, OracleDB} \\[1mm]
+     \textbf{Methodologies}{: Agile, Scrum, REST API Development, Object Oriented Programming} \\[1mm]
+     \textbf{Certifications}{: AWS Certified Cloud Practitioner, Meta Introduction to Back-end Development} \\[1mm]
+    }}
+ \end{itemize}
+ \vspace{-15pt}
+
+%-----------WORK EXPERIENCE-----------
+\section{Work Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Teach and Serve $|$ Founding Engineer}{Aug. 2025 -- Present}
+      {Stack: Spring Boot, React.js, Java, JavaScript, PostgreSQL, Redis, AWS, Docker}{Chelmsford, MA}
+      \resumeItemListStart
+        \resumeItem{Achieved sub 50ms latency for secure real-time messaging by architecting a WebSocket infrastructure with Redis rate limiting, optimistic UI updates, and encrypted data.}
+        \resumeItem{Orchestrated a semantic matching engine that improved candidate ranking relevance by replacing brittle keyword search with high dimensional vector encoding using OpenAI API and cosine similarity search in PostgreSQL.}
+        \resumeItem{Leading the architecture, implementation, and deployment of a production mentorship platform connecting underserved students with mentors, establishing role-based security protocols and scalable backend infrastructure.}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Fidelity Investments $|$ Software Engineer Intern}{June 2025 -- Aug. 2025}
+      {Stack: Angular, Spring Boot, TypeScript, Java, Redis, PostgreSQL, AWS, Kubernetes}{Merrimack, NH}
+      \resumeItemListStart
+        \resumeItem{Supported 5 million+ daily requests and slashed metadata load times by 30\% through modernizing legacy metadata systems with Angular and Spring Boot, optimized via Redis caching and SQL tuning.}
+        \resumeItem{Eliminated weekly data pipeline failures by stabilizing the daily API reporting tool, leveraging AWS S3, Snowflake, and Splunk to ensure 100\% reliable data ingestion.}
+        \resumeItem{Enforced cluster-wide security compliance across Amazon EKS applications by implementing Open Policy Agent (OPA) policies, automating deployment via Jenkins continuous integration and continuous deployment (CI/CD) pipelines.}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {University of Massachusetts Lowell $|$ Research Assistant}{June -- Aug. 2024}
+      {Stack: Python, PyTorch, Image Segmentation}{Lowell, MA}
+      \resumeItemListStart
+        \resumeItem{Accelerated training throughput for medical imaging applications by engineering a Python pipeline that filtered 99\% of defective data and automated the generation of 10,000+ segmentation masks.}
+        \resumeItem{Maximized tumor detection accuracy in endoscopy imagery by optimizing PyTorch segmentation models through targeted data augmentations and custom loss function tuning.}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Charm Sciences $|$ Software Engineer Intern}{June -- Aug. 2023}
+      {Stack: Python, Excel}{Andover, MA}
+      \resumeItemListStart
+        \resumeItem{Engineered Python test scripts to accelerate testing of production incubators, reducing manual testing time by 85\% and ensuring consistent quality assurance across 2,000+ hardware units.}
+      \resumeItemListEnd
+      
+  \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+    
+      \resumeProjectHeading
+          {\textbf{Lightbulb} $|$ uselightbulb.vercel.app}{Next.js $|$ Python $|$ Flask}
+          \resumeItemListStart
+            \resumeItem{Achieved a 95\% reduction in backend latency (60s down to 3s) by engineering a cronjob strategy to mitigate cold-start delays on Render, supported by a fully automated CI/CD pipeline via GitHub Actions.}
+            \resumeItem{Developed and deployed a full-stack application using Next.js and Flask, designing RESTful APIs and integrating Meta Llama API to generate personalized coding project ideas for 100+ users.}
+          \resumeItemListEnd
+          \vspace{-3pt}
+          
+      \resumeProjectHeading
+          {\textbf{Moodscape} $|$ github.com/AlthanN/hackMood}{JavaScript $|$ PostgreSQL $|$ React.js}
+          \resumeItemListStart
+            \resumeItem{Led full development of backend using Node.js, Express.js, and PostgreSQL; implemented OAuth 2.0 with Spotify and Last.fm APIs, adding friends and mood history features through REST APIs powering CRUD operations.}
+          \resumeItemListEnd
+          
+    \resumeSubHeadingListEnd
+
+\end{document}
